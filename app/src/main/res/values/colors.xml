@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="arka_plan">#F4F5F7</color>
+    <color name="kart_arka_plan">#FFFFFF</color>
+    <color name="yazi_ana">#212121</color>
+    <color name="yazi_ikincil">#666666</color>
+
+    <color name="altin_renk">#D4A017</color>
+    <color name="gumus_renk">#546E7A</color>
+    <color name="dolar_renk">#2E7D32</color>
+    <color name="euro_renk">#1565C0</color>
+
+    <color name="artis_yesil">#2E7D32</color>
+    <color name="dusus_kirmizi">#C62828</color>
+    <color name="cubuk_arka_plan">#E0E0E0</color>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Altın ve Gümüş Takip</string>
+    <string name="yenile">Yenile</string>
+    <string name="hesapla">Hesapla</string>
+    <string name="altin_baslik">ALTIN (XAU)</string>
+    <string name="gumus_baslik">GÜMÜŞ (XAG)</string>
+    <string name="gecmis_baslik">Gün Gün Dağılım (Son 14 Gün)</string>
+    <string name="yukleniyor">Veriler yükleniyor...</string>
+</resources>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Koyu modern petrol-lacivert degrade arka plan -->
+    <path android:pathData="M0,0 H108 V108 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="10"
+                android:startY="10"
+                android:endX="98"
+                android:endY="98"
+                android:type="linear">
+                <item android:offset="0" android:color="#1E3A5F" />
+                <item android:offset="1" android:color="#0D1724" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Arka planda ince altin parlama halkasi -->
+    <path
+        android:fillColor="#14F0B90B"
+        android:pathData="M54,18 A36,36 0 1,1 53.99,18 Z" />
+
+    <!-- Ince yatay grafik kilavuz cizgileri -->
+    <path
+        android:strokeColor="#22FFFFFF"
+        android:strokeWidth="1.2"
+        android:pathData="M20,38 H88 M20,56 H88 M20,74 H88" />
+
+    <!-- 1. Mum (Gumus / Gri-Mavi) -->
+    <path
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M30,52 V76" />
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M25.5,58 H34.5 V70 H25.5 Z" />
+
+    <!-- 2. Mum (Kirmizi / Dusus) -->
+    <path
+        android:strokeColor="#EF5350"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M46,44 V72" />
+    <path
+        android:fillColor="#EF5350"
+        android:pathData="M41.5,50 H50.5 V65 H41.5 Z" />
+
+    <!-- 3. Mum (Yesil / Yukselis) -->
+    <path
+        android:strokeColor="#26A69A"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M62,34 V66" />
+    <path
+        android:fillColor="#26A69A"
+        android:pathData="M57.5,41 H66.5 V59 H57.5 Z" />
+
+    <!-- 4. Mum (Parlak Altin / Zirve) -->
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M78,24 V56" />
+    <path android:pathData="M73,30 H83 V50 H73 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="73"
+                android:startY="30"
+                android:endX="83"
+                android:endY="50"
+                android:type="linear">
+                <item android:offset="0" android:color="#FFE082" />
+                <item android:offset="1" android:color="#D4A017" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Altin yukselen trend cizgisi ve ok ucu -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M22,78 L42,66 L58,54 L84,26" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M75,26 H84 V35" />
+
+</vector>

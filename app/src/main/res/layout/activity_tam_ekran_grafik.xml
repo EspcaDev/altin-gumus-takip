@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#131722"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- Ust Koyu Kontrol Cubugu (Yatay Tam Ekran) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:background="#1E222D"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="10dp">
+
+        <TextView
+            android:id="@+id/tvTamEkranBaslik"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Altın (TL)"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnTe1S"
+            android:layout_width="42dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="3dp"
+            android:padding="0dp"
+            android:text="1S"
+            android:textAllCaps="false"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnTe7G"
+            android:layout_width="42dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="3dp"
+            android:padding="0dp"
+            android:text="7G"
+            android:textAllCaps="false"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnTe14G"
+            android:layout_width="44dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="3dp"
+            android:padding="0dp"
+            android:text="14G"
+            android:textAllCaps="false"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnTe30G"
+            android:layout_width="44dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="8dp"
+            android:padding="0dp"
+            android:text="30G"
+            android:textAllCaps="false"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnTeCizgi"
+            android:layout_width="50dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="3dp"
+            android:padding="0dp"
+            android:text="Çizgi"
+            android:textAllCaps="false"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnTeMum"
+            android:layout_width="46dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="3dp"
+            android:padding="0dp"
+            android:text="Mum"
+            android:textAllCaps="false"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnTeMa"
+            android:layout_width="44dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="8dp"
+            android:padding="0dp"
+            android:text="MA"
+            android:textAllCaps="false"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnTeZoomIn"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="2dp"
+            android:backgroundTint="#2A2E39"
+            android:padding="0dp"
+            android:text="+"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnTeZoomOut"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="2dp"
+            android:backgroundTint="#2A2E39"
+            android:padding="0dp"
+            android:text="-"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnTeSifirla"
+            android:layout_width="36dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="8dp"
+            android:backgroundTint="#2A2E39"
+            android:padding="0dp"
+            android:text="1x"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnTeKapat"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:backgroundTint="#C62828"
+            android:paddingHorizontal="10dp"
+            android:text="Kapat"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Tam Ekran Yatay Grafik -->
+    <com.odev.altingumustakip.BasitGrafikView
+        android:id="@+id/tamEkranGrafik"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

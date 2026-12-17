@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AltinGumusTakip" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/altin_renk</item>
+        <item name="colorPrimaryVariant">#8B6508</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">@color/altin_renk</item>
+    </style>
+</resources>
